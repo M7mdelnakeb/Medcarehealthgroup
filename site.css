@@ -289,3 +289,4 @@ a.ch:hover { border-color: var(--teal); transform: translateY(-2px); }
 .simple .ic svg { width: 36px; height: 36px; }
 .simple h1 { font-size: clamp(1.7rem, 3vw, 2.3rem); }
 .simple p { color: var(--muted); margin: 12px auto 28px; max-width: 520px; font-size: 1.05rem; }
+.foot-bottom .founded { display: block; margin-bottom: 6px; }
